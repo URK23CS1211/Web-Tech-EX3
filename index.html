@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gourmet Delight Menu</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fffaf5;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      background-color: #f05454;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+    }
+
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 30px 10px;
+    }
+
+    figure {
+      width: 300px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #fff;
+      transition: transform 0.3s;
+    }
+
+    figure:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    figcaption {
+      padding: 15px;
+      font-size: 1rem;
+      text-align: center;
+      background-color: #fefefe;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      background-color: #f05454;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .menu-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Gourmet Delight Menu</h1>
+    <p>Our Best Dishes with Love ❤️</p>
+  </header>
+
+  <div class="menu-container">
+    <figure>
+      <img src="C:\Users\sakth\Downloads\Classic Margherita.webp" alt="Pizza">
+      <figcaption>Cheesy Farmhouse Pizza – A customer favorite!</figcaption>
+    </figure>
+
+    <figure>
+      <img src="C:\Users\sakth\Downloads\Smoky BBQ Burger.webp" alt="Burger">
+      <figcaption>Smoky Beef Burger with fresh veggies 🥬</figcaption>
+    </figure>
+
+    <figure>
+      <img src="C:\Users\sakth\Downloads\Creamy Alfredo Pasta.webp" alt="Pasta">
+      <figcaption>Creamy Alfredo Pasta with garlic bread 🍝</figcaption>
+    </figure>
+
+    <figure>
+      <img src="C:\Users\sakth\Downloads\Fresh Green Salad.webp" alt="Fruit Salad">
+      <figcaption>Fresh fruit salad which makes you to feel the nature</figcaption>
+    </figure>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Gourmet Delight | All rights reserved</p>
+  </footer>
+
+</body>
+</html>
